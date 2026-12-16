@@ -20,6 +20,19 @@ This is a from-scratch, WETH9-style contract (no OpenZeppelin), kept small and r
 
 - Full theory notes and a line-by-line code walkthrough (Roman Urdu): [NOTES.md](NOTES.md)
 
+
+<!-- sepolia-deployment:start -->
+
+## Sepolia Testnet Deployment (verified on Etherscan)
+
+Deployed with Foundry (`forge script ... --broadcast --verify`) by `0xE4A1B4F4b145eaaE81AAf90211e35A60c1A1d7D4`. Chain ID 11155111.
+
+| Script | Contract | Address (verified source) | Tx |
+|---|---|---|---|
+| `DeployWETH.s.sol` | WETH | [`0x17d206ccf09beca15bd5c3af6e96be59731c901d`](https://sepolia.etherscan.io/address/0x17d206ccf09beca15bd5c3af6e96be59731c901d#code) | [`0x87a8b608…`](https://sepolia.etherscan.io/tx/0x87a8b60874fd3ed4cb4e60319516eac5d1e6339386065e2f4c1043bb79a1a2b3) |
+
+<!-- sepolia-deployment:end -->
+
 ---
 
 ## 1. Project structure
